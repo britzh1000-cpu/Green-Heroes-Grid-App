@@ -1,0 +1,6 @@
+{
+  "name": "Green Heroes: Sishen Mine Energy Dashboard",
+  "description": "Interactive energy resilience dashboard for Kumba's Sishen mine, monitoring equipment consumption, solar/battery storage, and Eskom grid stability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
